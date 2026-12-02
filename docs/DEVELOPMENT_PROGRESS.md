@@ -695,3 +695,10 @@ was performed.
   suites, including 1,167 Tracker assertions. Current binary artifacts are
   under `build/final-0.9.20-audit/dist/`. Live acceptance checks for the
   removed tab and native marker visibility remain open.
+
+## WoT EU 2.4.2.1 compatibility candidate (2026-12-02)
+
+- Published v0.9.21 targets EU 2.4.2.0; its source-version PR #9 remained open when this candidate was prepared. Restore its release entry in the changelog while retaining the current main branch's license and package-check updates.
+- Target v0.9.22 and EU 2.4.2.1. Use live client resources via the manual candidate workflow or a matching installed EU client, not the mirror CI build.
+- No changes to WNX formulas, runtime hooks, settings, Tracker, networking, package identity or dependencies. The runtime version constant is bumped only.
+- Pending: matching client manifest, candidate compilation and package checks, and live validation including hangar, loading, battle panels, Alt/Tab, overhead markers, Tracker persistence, settings and modpack coexistence. No v0.9.22 binary is published by this change.
