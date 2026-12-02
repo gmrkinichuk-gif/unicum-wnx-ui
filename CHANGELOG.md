@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.9.22
+
+- Target World of Tanks EU 2.4.2.1 (December 2, 2026) as a compatibility candidate.
+- Rebuild Scaleform components using matching live client libraries and markers app; require the correct client manifest and package checksums.
+- Preserve WNX calculations, Tracker, settings, package identity and data-use behavior.
+- Build and in-game validation are pending; this entry does not announce a release.
+
+## 0.9.21
+
+- Compatibility release for World of Tanks EU 2.4.2.0, published November 25, 2026.
+- Rebuilt Scaleform components using matching client resources and updated installation paths and package version, as recorded in the published release notes.
+- Preserved existing WNX calculations, session tracker, battle overlays and settings.
+
 ## 0.9.20
 
 - Match the Tracker settings window to the rating-tinted glass card.
