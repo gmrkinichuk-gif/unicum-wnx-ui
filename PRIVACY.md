@@ -1,6 +1,6 @@
 # Privacy and data use
 
-Applies to Unicum WNX UI 0.9.20. This document describes the mod itself and
+Applies to Unicum WNX UI 0.9.23. This document describes the mod itself and
 the two services it contacts. Wargaming publishes its own
 [Privacy Policy](https://legal.wargaming.net/en/user-documents/privacy/privacy-policy/view/).
 

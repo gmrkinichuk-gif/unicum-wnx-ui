@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.23
+
+- Update compatibility for World of Tanks EU 2.4.2.2 (build 1018).
+- Rebuild the battle marker and UI components from this client; keep ratings, Tracker history and settings unchanged.
+
 ## 0.9.22
 
 - Target World of Tanks EU 2.4.2.1 (December 2, 2026) as a compatibility candidate.
